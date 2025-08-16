@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+    margin:50px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+body{
+    background-color: rgb(78, 82, 82);
+}
+.container{
+    position: absolute;
+    justify-items: center;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(153, 217, 252);
+    margin-left:40px;
+    margin-top: 30px;
+    font-size: larger;
+    box-shadow: 8px 8px 10px 10px rgb(40, 44, 50) ;
+}
+.btn{
+    width: 200px;
+    height: 50px;
+    font-size: medium;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to left ,rgb(245, 77, 15),rgb(247, 255, 3));
+    box-shadow: 5px 5px 10px rgb(218, 255, 6);
+    color: rgb(61, 9, 230);
+    margin-left: 530px;
+    transition: transform 1.4s ease ,box-shadow 1.3s ease ,color 1.3s ease-in-out;
+    cursor: pointer;
+}
+.btn:hover{
+    transform: scale(1.22);
+    background: linear-gradient(to right ,rgb(236, 111, 9) ,rgb(234, 67, 12));
+    color: azure;
+    box-shadow: 5px 5px 8px rgb(222, 21, 14);
+  
+}
+.header{
+    text-align: center;
+    color:rgb(61, 14, 231) ;
+}
+.passwordText{
+    font-size: larger;
+    color: rgb(0, 76, 255);
+    border: none;
+    border-radius: 10px ;
+    padding:20px 20px 20px 20px;
+    background: linear-gradient(to right , rgb(144, 226, 218) ,rgb(227, 213, 223));
+}
